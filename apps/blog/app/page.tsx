@@ -5,6 +5,8 @@ import ClickableCard from "@/components/ClickableCard";
 import HomeHero from "@/components/HomeHero";
 import SidebarLayout from "@/components/SidebarLayout";
 
+export const dynamic = "force-dynamic";
+
 export async function generateMetadata(): Promise<Metadata> {
   const site = await getSiteConfig();
   return {

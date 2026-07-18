@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { renderMarkdownToHtml } from "@youngblog/shared";
 import { getSiteConfig } from "@/lib/api";
 
+export const dynamic = "force-dynamic";
+
 export async function generateMetadata(): Promise<Metadata> {
   const site = await getSiteConfig();
   return {

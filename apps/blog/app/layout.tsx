@@ -5,6 +5,8 @@ import type { CSSProperties, ReactNode } from "react";
 import { getFontTheme } from "@youngblog/shared";
 import { getSiteConfig } from "@/lib/api";
 
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = {
   title: "YoungBlog",
   description: "A minimal personal blog scaffold rebuilt with TypeScript and Python.",

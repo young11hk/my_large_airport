@@ -4,6 +4,8 @@ import { getArticle, getSiteConfig } from "@/lib/api";
 import ScrollToTopOnMount from "@/components/ScrollToTopOnMount";
 import SidebarLayout from "@/components/SidebarLayout";
 
+export const dynamic = "force-dynamic";
+
 type Props = {
   params: Promise<{ slug: string }>;
 };

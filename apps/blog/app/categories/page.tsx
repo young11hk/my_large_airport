@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getCategories } from "@/lib/api";
 
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = {
   title: "分类 | YoungBlog",
   description: "浏览 YoungBlog 的所有分类，并进入对应分类页继续阅读。",

@@ -9,6 +9,7 @@
     "start": "next start"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.110.7",
     "@youngblog/shared": "*",
     "next": "^15.0.0",
     "react": "^19.0.0",

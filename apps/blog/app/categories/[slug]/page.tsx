@@ -4,6 +4,8 @@ import { getArticles, getCategories, getSiteConfig } from "@/lib/api";
 import ClickableCard from "@/components/ClickableCard";
 import SidebarLayout from "@/components/SidebarLayout";
 
+export const dynamic = "force-dynamic";
+
 type Props = {
   params: Promise<{ slug: string }>;
 };
