@@ -1,0 +1,13 @@
+{
+  "name": "youngblog",
+  "private": true,
+  "workspaces": [
+    "apps/blog",
+    "apps/admin",
+    "packages/shared"
+  ],
+  "scripts": {
+    "dev:blog": "npm --workspace apps/blog run dev",
+    "dev:admin": "npm --workspace apps/admin run dev"
+  }
+}
