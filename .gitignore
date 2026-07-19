@@ -1,4 +1,7 @@
 node_modules
+.agents
+AGENTS.md
+skills-lock.json
 .next
 .next-dev
 dist
