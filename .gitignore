@@ -21,3 +21,7 @@ output
 tmp
 uploads
 docs/LOCAL_SECRETS.md
+
+.agents
+AGENTS.md
+skills-lock.json
